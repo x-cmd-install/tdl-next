@@ -38,7 +38,7 @@ Total: **130,201** lines of code across **398** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,946 · **Forks**: 58 · **Open issues**: 2 · **Contributors**: 4
+- **Stars**: 2,953 · **Forks**: 59 · **Open issues**: 2 · **Contributors**: 4
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **130,201** lines of code across **398** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 8 | 1 | 0 | 2 | 0 | 964 |
-| last60d | 2026-10-10 | 8 | 1 | 0 | 2 | 0 | 964 |
-| 90d | 2026-09-10 | 8 | 1 | 0 | 2 | 0 | 964 |
-| last180d | 2026-06-12 | 8 | 1 | 0 | 2 | 0 | 987 |
-| 360d | 2025-12-14 | 8 | 1 | 0 | 2 | 0 | 1047 |
-| last720d | 2024-12-19 | 8 | 1 | 0 | 2 | 0 | 1138 |
+| 30d | 2026-11-10 | 8 | 1 | 0 | 2 | 0 | 964 |
+| last60d | 2026-10-11 | 8 | 1 | 0 | 2 | 0 | 964 |
+| 90d | 2026-09-11 | 8 | 1 | 0 | 2 | 0 | 964 |
+| last180d | 2026-06-13 | 8 | 1 | 0 | 2 | 0 | 987 |
+| 360d | 2025-12-15 | 8 | 1 | 0 | 2 | 0 | 1047 |
+| last720d | 2024-12-20 | 8 | 1 | 0 | 2 | 0 | 1135 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for tdl-next lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:01:56Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:20:14Z._
