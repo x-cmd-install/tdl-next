@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 449,
       "digest": "sha256:d11cea4632703c83c10de0a1ca06cc035bd1c9cb0fc0cfe675306337819e4431",
-      "download_count": 30,
+      "download_count": 58,
       "created_at": "2026-12-13T07:11:39Z",
       "updated_at": "2026-12-13T07:11:39Z",
       "browser_download_url": "https://github.com/beautifulrem/tdl-next/releases/download/v0.2.1/tdln_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10892908,
       "digest": "sha256:fc60edeb4b9c252cbac549d6b340de1ebb4f2f28065eab3c792189d4587cc4a9",
-      "download_count": 8,
+      "download_count": 13,
       "created_at": "2026-12-13T07:11:39Z",
       "updated_at": "2026-12-13T07:11:40Z",
       "browser_download_url": "https://github.com/beautifulrem/tdl-next/releases/download/v0.2.1/tdln_Linux_64bit.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 10203711,
       "digest": "sha256:abb1c91e8f6b4cc5c44ebdbef4141cec1ebdb399d9233e479cbb2bf991ef812d",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-13T07:11:39Z",
       "updated_at": "2026-12-13T07:11:39Z",
       "browser_download_url": "https://github.com/beautifulrem/tdl-next/releases/download/v0.2.1/tdln_Linux_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9895413,
       "digest": "sha256:5815d593244963a1d2a806a60b042a2418d46977d88a7c5646cb0b187f81d594",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-13T07:11:39Z",
       "updated_at": "2026-12-13T07:11:40Z",
       "browser_download_url": "https://github.com/beautifulrem/tdl-next/releases/download/v0.2.1/tdln_MacOS_64bit.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 9172457,
       "digest": "sha256:de931e42ef62b08f7218e39782b58b01c64adfdb9e4ab66f2de9601c4ecb2211",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-13T07:11:39Z",
       "updated_at": "2026-12-13T07:11:40Z",
       "browser_download_url": "https://github.com/beautifulrem/tdl-next/releases/download/v0.2.1/tdln_MacOS_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 11364353,
       "digest": "sha256:b83d5c2abe8a26d58d1aaef0edd10db06f08471fdd0ba34da53f5061747ee5e2",
-      "download_count": 24,
+      "download_count": 53,
       "created_at": "2026-12-13T07:11:39Z",
       "updated_at": "2026-12-13T07:11:40Z",
       "browser_download_url": "https://github.com/beautifulrem/tdl-next/releases/download/v0.2.1/tdln_Windows_64bit.zip"
