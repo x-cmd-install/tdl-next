@@ -14,15 +14,15 @@ x install tdl-next
 
 ## 代码洞察
 
-合计: **154,444** 行代码（覆盖前 5 种语言、共 **470** 个文件）。
+合计: **146,416** 行代码（覆盖前 5 种语言、共 **531** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 128,839 | 1,842 | 9,480 | 354 |
-| Python | 23,992 | 239 | 2,995 | 99 |
-| Toml | 593 | 24 | 103 | 12 |
-| Sh | 479 | 33 | 55 | 4 |
-| PowerShell | 269 | 8 | 24 | 1 |
+| Rust | 122,544 | 1,752 | 9,467 | 400 |
+| Python | 22,264 | 228 | 2,980 | 114 |
+| Toml | 598 | 25 | 104 | 12 |
+| Sh | 480 | 33 | 55 | 4 |
+| PowerShell | 264 | 8 | 24 | 1 |
 
 ## 源代码
 
@@ -32,39 +32,39 @@ x install tdl-next
 
 ## 发布
 
-- **最新版本**: `nightly` (2026-12-13)
-- **最近提交**: 2026-12-15
+- **最新版本**: `v0.2.4` (2026-12-16)
+- **最近提交**: 2026-12-16
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 3,013 · **Fork**: 63 · **开放 issue**: 3 · **贡献者**: 4
+- **Star**: 3,014 · **Fork**: 64 · **开放 issue**: 3 · **贡献者**: 4
 
 ## 累计统计
 
-- **发布数**: 10 · **已合并 PR**: 1 · **开放 PR**: 0 · **已关闭 issue**: 3 · **开放 issue**: 0 · **提交数**: 2392
+- **发布数**: 11 · **已合并 PR**: 1 · **开放 PR**: 1 · **已关闭 issue**: 3 · **开放 issue**: 0 · **提交数**: 2408
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 10 | 1 | 0 | 3 | 0 | 1403 |
-| last60d | 2026-10-16 | 10 | 1 | 0 | 3 | 0 | 1403 |
-| 90d | 2026-09-16 | 10 | 1 | 0 | 3 | 0 | 1403 |
-| last180d | 2026-06-18 | 10 | 1 | 0 | 3 | 0 | 1426 |
-| 360d | 2025-12-20 | 10 | 1 | 0 | 3 | 0 | 1478 |
-| last720d | 2024-12-25 | 10 | 1 | 0 | 3 | 0 | 1573 |
+| 30d | 2026-11-16 | 11 | 1 | 1 | 3 | 0 | 1419 |
+| last60d | 2026-10-17 | 11 | 1 | 1 | 3 | 0 | 1419 |
+| 90d | 2026-09-17 | 11 | 1 | 1 | 3 | 0 | 1419 |
+| last180d | 2026-06-19 | 11 | 1 | 1 | 3 | 0 | 1442 |
+| 360d | 2025-12-21 | 11 | 1 | 1 | 3 | 0 | 1494 |
+| last720d | 2024-12-26 | 11 | 1 | 1 | 3 | 0 | 1589 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [tdln_checksums.txt](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.1/tdln_checksums.txt) | 449 B | `other` |
-| [tdln_Linux_64bit.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.1/tdln_Linux_64bit.tar.gz) | 10.4 MiB | `native/unknown` |
-| [tdln_Linux_arm64.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.1/tdln_Linux_arm64.tar.gz) | 9.7 MiB | `native/linux/arm64` |
-| [tdln_MacOS_64bit.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.1/tdln_MacOS_64bit.tar.gz) | 9.4 MiB | `native/darwin/x64` |
-| [tdln_MacOS_arm64.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.1/tdln_MacOS_arm64.tar.gz) | 8.7 MiB | `native/darwin/arm64` |
-| [tdln_Windows_64bit.zip](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.1/tdln_Windows_64bit.zip) | 10.8 MiB | `native/win/x64` |
+| [tdln_checksums.txt](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.4/tdln_checksums.txt) | 449 B | `other` |
+| [tdln_Linux_64bit.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.4/tdln_Linux_64bit.tar.gz) | 10.7 MiB | `native/unknown` |
+| [tdln_Linux_arm64.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.4/tdln_Linux_arm64.tar.gz) | 10.0 MiB | `native/linux/arm64` |
+| [tdln_MacOS_64bit.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.4/tdln_MacOS_64bit.tar.gz) | 9.7 MiB | `native/darwin/x64` |
+| [tdln_MacOS_arm64.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.4/tdln_MacOS_arm64.tar.gz) | 9.0 MiB | `native/darwin/arm64` |
+| [tdln_Windows_64bit.zip](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.4/tdln_Windows_64bit.zip) | 11.1 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -75,4 +75,4 @@ tdl-next 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T21:13:22Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T15:16:06Z._
