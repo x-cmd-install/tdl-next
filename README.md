@@ -14,13 +14,13 @@ x install tdl-next
 
 ## Code insight
 
-Total: **146,416** lines of code across **531** files in the top 5 languages.
+Total: **148,071** lines of code across **533** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 122,544 | 1,752 | 9,467 | 400 |
-| Python | 22,264 | 228 | 2,980 | 114 |
-| Toml | 598 | 25 | 104 | 12 |
+| Rust | 123,533 | 1,775 | 9,532 | 402 |
+| Python | 22,682 | 237 | 3,015 | 114 |
+| Toml | 598 | 28 | 102 | 12 |
 | Sh | 480 | 33 | 55 | 4 |
 | PowerShell | 264 | 8 | 24 | 1 |
 
@@ -32,28 +32,28 @@ Total: **146,416** lines of code across **531** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.2.4` (2026-12-16)
-- **Last commit**: 2026-12-16
+- **Latest**: `nightly` (2026-12-16)
+- **Last commit**: 2026-12-24
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 3,053 · **Forks**: 67 · **Open issues**: 5 · **Contributors**: 4
+- **Stars**: 3,080 · **Forks**: 69 · **Open issues**: 5 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 1 · **Open PRs**: 2 · **Closed issues**: 3 · **Open issues**: 2 · **Commits**: 2408
+- **Releases**: 11 · **Merged PRs**: 17 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 2424
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 11 | 1 | 2 | 3 | 2 | 1414 |
-| last60d | 2026-10-24 | 11 | 1 | 2 | 3 | 2 | 1419 |
-| 90d | 2026-09-24 | 11 | 1 | 2 | 3 | 2 | 1419 |
-| last180d | 2026-06-26 | 11 | 1 | 2 | 3 | 2 | 1442 |
-| 360d | 2025-12-28 | 11 | 1 | 2 | 3 | 2 | 1494 |
-| last720d | 2025-01-02 | 11 | 1 | 2 | 3 | 2 | 1589 |
+| 30d | 2026-11-24 | 11 | 17 | 0 | 5 | 0 | 1430 |
+| last60d | 2026-10-25 | 11 | 17 | 0 | 5 | 0 | 1435 |
+| 90d | 2026-09-25 | 11 | 17 | 0 | 5 | 0 | 1435 |
+| last180d | 2026-06-27 | 11 | 17 | 0 | 5 | 0 | 1458 |
+| 360d | 2025-12-29 | 11 | 17 | 0 | 5 | 0 | 1510 |
+| last720d | 2025-01-03 | 11 | 17 | 0 | 5 | 0 | 1605 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for tdl-next lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:02:27Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:04:24Z._
