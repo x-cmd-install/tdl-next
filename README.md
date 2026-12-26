@@ -14,13 +14,13 @@ x install tdl-next
 
 ## Code insight
 
-Total: **151,332** lines of code across **539** files in the top 5 languages.
+Total: **151,442** lines of code across **542** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 125,991 | 1,812 | 9,654 | 406 |
+| Rust | 125,992 | 1,813 | 9,654 | 408 |
 | Python | 23,381 | 261 | 3,116 | 116 |
-| Toml | 603 | 29 | 102 | 12 |
+| Toml | 712 | 42 | 114 | 13 |
 | Sh | 480 | 33 | 55 | 4 |
 | PowerShell | 264 | 8 | 24 | 1 |
 
@@ -38,22 +38,22 @@ Total: **151,332** lines of code across **539** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,091 · **Forks**: 69 · **Open issues**: 6 · **Contributors**: 5
+- **Stars**: 3,092 · **Forks**: 71 · **Open issues**: 6 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 48 · **Open PRs**: 0 · **Closed issues**: 6 · **Open issues**: 0 · **Commits**: 2464
+- **Releases**: 12 · **Merged PRs**: 49 · **Open PRs**: 0 · **Closed issues**: 6 · **Open issues**: 0 · **Commits**: 2465
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 12 | 48 | 0 | 6 | 0 | 1470 |
-| last60d | 2026-10-26 | 12 | 48 | 0 | 6 | 0 | 1475 |
-| 90d | 2026-09-26 | 12 | 48 | 0 | 6 | 0 | 1475 |
-| last180d | 2026-06-28 | 12 | 48 | 0 | 6 | 0 | 1498 |
-| 360d | 2025-12-30 | 12 | 48 | 0 | 6 | 0 | 1550 |
-| last720d | 2025-01-04 | 12 | 48 | 0 | 6 | 0 | 1645 |
+| 30d | 2026-11-26 | 12 | 49 | 0 | 6 | 0 | 1471 |
+| last60d | 2026-10-27 | 12 | 49 | 0 | 6 | 0 | 1476 |
+| 90d | 2026-09-27 | 12 | 49 | 0 | 6 | 0 | 1476 |
+| last180d | 2026-06-29 | 12 | 49 | 0 | 6 | 0 | 1499 |
+| 360d | 2025-12-31 | 12 | 49 | 0 | 6 | 0 | 1551 |
+| last720d | 2025-01-05 | 12 | 49 | 0 | 6 | 0 | 1646 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for tdl-next lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:04:31Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:49:40Z._
