@@ -14,13 +14,13 @@ x install tdl-next
 
 ## 代码洞察
 
-合计: **162,081** 行代码（覆盖前 5 种语言、共 **549** 个文件）。
+合计: **162,075** 行代码（覆盖前 5 种语言、共 **549** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Rust | 136,469 | 2,067 | 10,278 | 414 |
 | Python | 23,534 | 266 | 3,140 | 117 |
-| Toml | 721 | 43 | 115 | 13 |
+| Toml | 715 | 42 | 115 | 13 |
 | Sh | 480 | 33 | 55 | 4 |
 | PowerShell | 264 | 8 | 24 | 1 |
 
@@ -32,39 +32,39 @@ x install tdl-next
 
 ## 发布
 
-- **最新版本**: `nightly` (2026-12-24)
-- **最近提交**: 2026-12-29
+- **最新版本**: `v0.2.6` (2026-12-30)
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 3,113 · **Fork**: 73 · **开放 issue**: 6 · **贡献者**: 5
+- **Star**: 3,118 · **Fork**: 73 · **开放 issue**: 6 · **贡献者**: 5
 
 ## 累计统计
 
-- **发布数**: 12 · **已合并 PR**: 76 · **开放 PR**: 0 · **已关闭 issue**: 6 · **开放 issue**: 0 · **提交数**: 2492
+- **发布数**: 13 · **已合并 PR**: 77 · **开放 PR**: 6 · **已关闭 issue**: 6 · **开放 issue**: 0 · **提交数**: 2494
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 7 | 76 | 0 | 6 | 0 | 1002 |
-| last60d | 2026-10-31 | 12 | 76 | 0 | 6 | 0 | 1503 |
-| 90d | 2026-10-01 | 12 | 76 | 0 | 6 | 0 | 1503 |
-| last180d | 2026-07-03 | 12 | 76 | 0 | 6 | 0 | 1526 |
-| 360d | 2026-01-04 | 12 | 76 | 0 | 6 | 0 | 1578 |
-| last720d | 2025-01-09 | 12 | 76 | 0 | 6 | 0 | 1672 |
+| 30d | 2026-12-01 | 6 | 77 | 6 | 6 | 0 | 1004 |
+| last60d | 2026-11-01 | 13 | 77 | 6 | 6 | 0 | 1505 |
+| 90d | 2026-10-02 | 13 | 77 | 6 | 6 | 0 | 1505 |
+| last180d | 2026-07-04 | 13 | 77 | 6 | 6 | 0 | 1528 |
+| 360d | 2026-01-05 | 13 | 77 | 6 | 6 | 0 | 1580 |
+| last720d | 2025-01-10 | 13 | 77 | 6 | 6 | 0 | 1674 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [tdln_checksums.txt](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.5/tdln_checksums.txt) | 449 B | `other` |
-| [tdln_Linux_64bit.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.5/tdln_Linux_64bit.tar.gz) | 11.0 MiB | `native/unknown` |
-| [tdln_Linux_arm64.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.5/tdln_Linux_arm64.tar.gz) | 10.3 MiB | `native/linux/arm64` |
-| [tdln_MacOS_64bit.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.5/tdln_MacOS_64bit.tar.gz) | 10.1 MiB | `native/darwin/x64` |
-| [tdln_MacOS_arm64.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.5/tdln_MacOS_arm64.tar.gz) | 9.3 MiB | `native/darwin/arm64` |
-| [tdln_Windows_64bit.zip](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.5/tdln_Windows_64bit.zip) | 11.5 MiB | `native/win/x64` |
+| [tdln_checksums.txt](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.6/tdln_checksums.txt) | 449 B | `other` |
+| [tdln_Linux_64bit.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.6/tdln_Linux_64bit.tar.gz) | 11.9 MiB | `native/unknown` |
+| [tdln_Linux_arm64.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.6/tdln_Linux_arm64.tar.gz) | 11.2 MiB | `native/linux/arm64` |
+| [tdln_MacOS_64bit.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.6/tdln_MacOS_64bit.tar.gz) | 10.9 MiB | `native/darwin/x64` |
+| [tdln_MacOS_arm64.tar.gz](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.6/tdln_MacOS_arm64.tar.gz) | 10.1 MiB | `native/darwin/arm64` |
+| [tdln_Windows_64bit.zip](https://github.com/beautifulrem/tdl-next/releases/download/v0.2.6/tdln_Windows_64bit.zip) | 12.5 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -75,4 +75,4 @@ tdl-next 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:28:46Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:25:57Z._
